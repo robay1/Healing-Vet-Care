@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Veterinary Clinic Near Mohammadpur | Healing Vet Care</title>
+<meta name="description" content="Looking for a trusted veterinary clinic near Mohammadpur? Healing Vet Care provides professional home and clinic veterinary services with experienced registered veterinarians.">
+<meta name="keywords" content="veterinary clinic near Mohammadpur, vet near Mohammadpur, home vet service Mohammadpur, pet doctor Mohammadpur, animal clinic Dhaka">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --mint: #3ecf8e;
+    --mint-light: #a8f0d0;
+    --mint-pale: #e8faf3;
+    --green-deep: #1a7a52;
+    --green-mid: #2daa6e;
+    --white: #ffffff;
+    --grey-soft: #f5f7f6;
+    --grey-mid: #e2ebe7;
+    --grey-text: #6b7d75;
+    --dark: #1a2e26;
+    --dark-mid: #2c4a3e;
+    --shadow-sm: 0 2px 12px rgba(62,207,142,0.10);
+    --shadow-md: 0 8px 32px rgba(26,122,82,0.13);
+    --shadow-lg: 0 20px 60px rgba(26,122,82,0.16);
+    --radius: 18px;
+    --radius-sm: 10px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    overflow-x: hidden;
+  }
+
+  /* ── NAVBAR ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 999;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(62,207,142,0.12);
+    padding: 0 5%;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+    transition: box-shadow .3s;
+  }
+  nav.scrolled { box-shadow: var(--shadow-md); }
+
+  .logo {
+    display: flex; align-items: center; gap: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem; font-weight: 700; color: var(--dark);
+    text-decoration: none;
+  }
+  .logo-icon {
+    width: 38px; height: 38px;
+    background: linear-gradient(135deg, var(--mint), var(--green-deep));
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem;
+  }
+  .logo span { color: var(--green-deep); }
+
+  .nav-links {
+    display: flex; align-items: center; gap: 2rem;
+    list-style: none;
+  }
+  .nav-links a {
+    text-decoration: none; color: var(--dark-mid);
+    font-size: 0.95rem; font-weight: 500;
+    transition: color .2s;
+    position: relative;
+  }
+  .nav-links a::after {
+    content:''; position: absolute; bottom: -4px; left: 0; right: 0;
+    height: 2px; background: var(--mint);
+    transform: scaleX(0); transition: transform .25s;
+  }
+  .nav-links a:hover { color: var(--green-deep); }
+  .nav-links a:hover::after { transform: scaleX(1); }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--mint), var(--green-deep));
+    color: #fff; border: none; border-radius: 50px;
+    padding: 0.6rem 1.5rem; font-size: 0.9rem; font-weight: 600;
+    cursor: pointer; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 6px;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 4px 16px rgba(62,207,142,0.35);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(62,207,142,0.45); }
+
+  .btn-outline {
+    background: transparent; color: var(--green-deep);
+    border: 2px solid var(--mint); border-radius: 50px;
+    padding: 0.6rem 1.5rem; font-size: 0.9rem; font-weight: 600;
+    cursor: pointer; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 6px;
+    transition: all .2s;
+  }
+  .btn-outline:hover { background: var(--mint-pale); transform: translateY(-2px); }
+
+  .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--dark); margin: 5px 0; border-radius: 2px; transition: all .3s; }
+
+  /* ── HERO ── */
+  #home {
+    min-height: 100vh;
+    padding: 70px 5% 0;
+    display: flex; align-items: center;
+    background: linear-gradient(135deg, var(--mint-pale) 0%, #d4f5e6 40%, #f0fff8 100%);
+    position: relative; overflow: hidden;
+  }
+  #home::before {
+    content: '';
+    position: absolute; top: -60px; right: -60px;
+    width: 480px; height: 480px;
+    background: radial-gradient(circle, rgba(62,207,142,0.18) 0%, transparent 70%);
+    border-radius: 50%; pointer-events: none;
+  }
+  #home::after {
+    content: '';
+    position: absolute; bottom: -80px; left: -40px;
+    width: 320px; height: 320px;
+    background: radial-gradient(circle, rgba(45,170,110,0.12) 0%, transparent 70%);
+    border-radius: 50%; pointer-events: none;
+  }
+
+  .hero-inner {
+    max-width: 780px; margin: 0 auto; width: 100%;
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+    padding: 5rem 0;
+  }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(62,207,142,0.15); border: 1px solid rgba(62,207,142,0.3);
+    border-radius: 50px; padding: 6px 16px;
+    font-size: 0.8rem; font-weight: 600; color: var(--green-deep);
+    margin-bottom: 1.2rem;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 700; line-height: 1.2;
+    color: var(--dark);
+    margin-bottom: 1.2rem;
+    animation: fadeUp 0.7s ease 0.1s both;
+  }
+  .hero-title .highlight {
+    background: linear-gradient(135deg, var(--mint), var(--green-deep));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+
+  .hero-sub {
+    font-size: 1.05rem; line-height: 1.8; color: var(--grey-text);
+    margin-bottom: 2rem; max-width: 620px; margin-left: auto; margin-right: auto;
+    animation: fadeUp 0.7s ease 0.2s both;
+  }
+
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;
+    animation: fadeUp 0.7s ease 0.3s both;
+  }
+  .hero-stats { display: flex; gap: 2rem; margin-top: 2.5rem; justify-content: center;
+    animation: fadeUp 0.7s ease 0.4s both;
+  }
+  .stat { text-align: center; }
+  .stat-num { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 700; color: var(--green-deep); display: block; }
+  .stat-lbl { font-size: 0.78rem; color: var(--grey-text); font-weight: 500; }
+
+  .hero-visual {
+    display: flex; align-items: center; justify-content: center;
+    animation: fadeLeft 0.8s ease 0.3s both;
+    position: relative;
+  }
+  .hero-card {
+    background: white; border-radius: 28px;
+    box-shadow: var(--shadow-lg);
+    overflow: hidden; width: 100%; max-width: 440px;
+    position: relative;
+  }
+  .hero-img-box {
+    width: 100%; height: 320px;
+    background: linear-gradient(160deg, #c8f5e0 0%, #a0edd0 50%, #7de0bb 100%);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 8rem;
+    position: relative; overflow: hidden;
+  }
+  .hero-img-box::before {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0; height: 60px;
+    background: linear-gradient(to top, white, transparent);
+  }
+  .hero-card-info {
+    padding: 1.5rem 1.8rem 1.8rem;
+    display: flex; flex-direction: column; gap: 0.5rem;
+  }
+  .info-row { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--dark-mid); }
+  .info-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--mint); flex-shrink: 0; }
+
+  .float-badge {
+    position: absolute; top: -12px; right: -10px;
+    background: white; border-radius: 14px; padding: 10px 14px;
+    box-shadow: var(--shadow-md);
+    font-size: 0.8rem; font-weight: 600; color: var(--dark);
+    display: flex; align-items: center; gap: 6px;
+    animation: float 3s ease-in-out infinite;
+  }
+  .float-badge2 {
+    position: absolute; bottom: 80px; left: -20px;
+    background: linear-gradient(135deg, var(--mint), var(--green-deep));
+    color: white; border-radius: 14px; padding: 10px 14px;
+    box-shadow: var(--shadow-md);
+    font-size: 0.8rem; font-weight: 600;
+    display: flex; align-items: center; gap: 6px;
+    animation: float 3s ease-in-out 1.5s infinite;
+  }
+
+  /* ── SECTION COMMONS ── */
+  section { padding: 90px 5%; }
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+  .section-label {
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--mint);
+    margin-bottom: 0.6rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    font-weight: 700; color: var(--dark);
+    margin-bottom: 0.8rem; line-height: 1.25;
+  }
+  .section-sub { font-size: 1rem; color: var(--grey-text); line-height: 1.7; max-width: 560px; }
+
+  /* ── HOME SERVICE ── */
+  #home-service {
+    background: var(--grey-soft);
+    position: relative; overflow: hidden;
+  }
+  #home-service::before {
+    content: '🚗';
+    position: absolute; right: 4%; top: 50%;
+    transform: translateY(-50%);
+    font-size: 12rem; opacity: 0.04; pointer-events: none;
+  }
+
+  .service-layout {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-top: 3rem;
+  }
+
+  .service-cards {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+  }
+  .svc-card {
+    background: white; border-radius: var(--radius-sm);
+    padding: 1.2rem 1rem; text-align: center;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--grey-mid);
+    transition: all 0.25s ease;
+    cursor: default;
+  }
+  .svc-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--mint-light);
+  }
+  .svc-icon { font-size: 2rem; margin-bottom: 0.5rem; display: block; }
+  .svc-name { font-size: 0.88rem; font-weight: 600; color: var(--dark-mid); }
+
+  .home-svc-info { display: flex; flex-direction: column; gap: 1.2rem; }
+  .feature-pill {
+    display: flex; align-items: center; gap: 12px;
+    background: white; border-radius: 12px; padding: 1rem 1.2rem;
+    box-shadow: var(--shadow-sm); border: 1px solid var(--grey-mid);
+    transition: transform .2s;
+  }
+  .feature-pill:hover { transform: translateX(6px); }
+  .pill-icon {
+    width: 42px; height: 42px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--mint-pale), var(--mint-light));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; flex-shrink: 0;
+  }
+  .pill-text { font-size: 0.9rem; font-weight: 500; color: var(--dark-mid); }
+  .pill-sub { font-size: 0.78rem; color: var(--grey-text); }
+
+  /* ── CLINIC SERVICE ── */
+  #clinic-service { background: white; position: relative; overflow: hidden; }
+  #clinic-service::before {
+    content: '🏥';
+    position: absolute; left: 3%; top: 50%;
+    transform: translateY(-50%);
+    font-size: 12rem; opacity: 0.04; pointer-events: none;
+  }
+
+  .clinic-layout {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-top: 3rem;
+  }
+
+  .clinic-cards {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+  }
+  .clinic-card {
+    background: linear-gradient(155deg, var(--mint-pale), var(--grey-soft));
+    border-radius: var(--radius-sm); padding: 1.3rem 1rem;
+    text-align: center; border: 1px solid rgba(62,207,142,0.2);
+    transition: all .25s;
+  }
+  .clinic-card:hover {
+    background: linear-gradient(155deg, var(--mint-light), #c8f5e0);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* ── WHY CHOOSE US ── */
+  #why { background: linear-gradient(160deg, var(--dark) 0%, var(--dark-mid) 100%); }
+  #why .section-title { color: white; }
+  #why .section-label { color: var(--mint-light); }
+  #why .section-sub { color: rgba(255,255,255,0.65); }
+
+  .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .why-card {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(62,207,142,0.2);
+    border-radius: var(--radius); padding: 2rem 1.5rem; text-align: center;
+    transition: all .3s;
+  }
+  .why-card:hover { background: rgba(62,207,142,0.12); transform: translateY(-6px); border-color: var(--mint); }
+  .why-icon { font-size: 2.5rem; margin-bottom: 1rem; display: block; }
+  .why-title { font-weight: 700; font-size: 1rem; color: white; margin-bottom: 0.4rem; }
+  .why-desc { font-size: 0.85rem; color: rgba(255,255,255,0.55); line-height: 1.6; }
+
+  /* ── TESTIMONIALS ── */
+  #testimonials { background: var(--grey-soft); }
+  .test-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .test-card {
+    background: white; border-radius: var(--radius); padding: 1.8rem;
+    box-shadow: var(--shadow-sm); border: 1px solid var(--grey-mid);
+    transition: transform .25s, box-shadow .25s;
+  }
+  .test-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+  .stars { color: #f4b93e; font-size: 1rem; margin-bottom: 1rem; letter-spacing: 2px; }
+  .test-text { font-size: 0.92rem; color: var(--grey-text); line-height: 1.7; margin-bottom: 1.2rem; font-style: italic; }
+  .test-author { display: flex; align-items: center; gap: 10px; }
+  .avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--mint), var(--green-deep));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; color: white; font-weight: 700; flex-shrink: 0;
+  }
+  .author-name { font-weight: 600; font-size: 0.9rem; color: var(--dark); }
+  .author-pet { font-size: 0.78rem; color: var(--grey-text); }
+
+  /* ── LOCATION ── */
+  #location { background: white; }
+  .map-wrap {
+    margin-top: 2.5rem; border-radius: var(--radius);
+    overflow: hidden; box-shadow: var(--shadow-lg);
+    border: 3px solid var(--mint-light);
+    height: 400px;
+  }
+  .map-wrap iframe { width: 100%; height: 100%; border: none; }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--mint-pale); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; margin-top: 3rem; }
+  .contact-info { display: flex; flex-direction: column; gap: 1.2rem; }
+  .contact-card {
+    background: white; border-radius: var(--radius-sm); padding: 1.2rem 1.4rem;
+    display: flex; align-items: center; gap: 14px;
+    box-shadow: var(--shadow-sm); border: 1px solid var(--grey-mid);
+  }
+  .contact-icon { font-size: 1.5rem; }
+  .contact-label { font-size: 0.78rem; color: var(--grey-text); font-weight: 500; }
+  .contact-val { font-size: 1rem; font-weight: 700; color: var(--dark); }
+
+  .contact-btns { display: flex; gap: 1rem; margin-top: 0.5rem; }
+  .btn-call {
+    background: linear-gradient(135deg, #2daa6e, #1a7a52);
+    color: white; border: none; border-radius: 50px;
+    padding: 0.75rem 1.5rem; font-size: 0.95rem; font-weight: 600;
+    cursor: pointer; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 4px 16px rgba(45,170,110,0.35);
+  }
+  .btn-call:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(45,170,110,0.45); }
+
+  .btn-wa {
+    background: linear-gradient(135deg, #25d366, #128c50);
+    color: white; border: none; border-radius: 50px;
+    padding: 0.75rem 1.5rem; font-size: 0.95rem; font-weight: 600;
+    cursor: pointer; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 4px 16px rgba(37,211,102,0.35);
+  }
+  .btn-wa:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,211,102,0.45); }
+
+  .form-box {
+    background: white; border-radius: var(--radius); padding: 2rem;
+    box-shadow: var(--shadow-md);
+  }
+  .form-title { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; color: var(--dark); margin-bottom: 1.5rem; }
+  .form-group { margin-bottom: 1rem; }
+  .form-group label { display: block; font-size: 0.83rem; font-weight: 600; color: var(--dark-mid); margin-bottom: 0.4rem; }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 0.75rem 1rem;
+    border: 1.5px solid var(--grey-mid); border-radius: 10px;
+    font-family: 'DM Sans', sans-serif; font-size: 0.93rem; color: var(--dark);
+    background: var(--grey-soft);
+    transition: border-color .2s, box-shadow .2s; outline: none;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: var(--mint); box-shadow: 0 0 0 3px rgba(62,207,142,0.15);
+    background: white;
+  }
+  .form-group textarea { resize: vertical; height: 90px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--dark);
+    color: rgba(255,255,255,0.75);
+    padding: 60px 5% 30px;
+  }
+  .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; }
+  .footer-logo { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: white; font-weight: 700; margin-bottom: 1rem; display: flex; align-items: center; gap: 10px; }
+  .footer-desc { font-size: 0.88rem; line-height: 1.7; margin-bottom: 1.5rem; }
+  .social-row { display: flex; gap: 10px; }
+  .social-btn {
+    width: 36px; height: 36px; border-radius: 8px;
+    background: rgba(62,207,142,0.15); border: 1px solid rgba(62,207,142,0.2);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem; cursor: pointer; transition: all .2s; text-decoration: none;
+  }
+  .social-btn:hover { background: var(--mint); transform: translateY(-2px); }
+  .footer-col h4 { font-size: 0.95rem; font-weight: 700; color: white; margin-bottom: 1rem; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+  .footer-col ul a { text-decoration: none; color: rgba(255,255,255,0.6); font-size: 0.88rem; transition: color .2s; }
+  .footer-col ul a:hover { color: var(--mint); }
+  .footer-bottom {
+    max-width: 1200px; margin: 3rem auto 0;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 1.5rem;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.82rem; color: rgba(255,255,255,0.4);
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp { from { opacity:0; transform: translateY(30px); } to { opacity:1; transform: none; } }
+  @keyframes fadeLeft { from { opacity:0; transform: translateX(40px); } to { opacity:1; transform: none; } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* ── MOBILE ── */
+  @media (max-width: 900px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 2rem; text-align: center; padding: 3rem 0; }
+    .hero-btns, .hero-stats { justify-content: center; }
+    .hero-visual { display: none; }
+    .service-layout, .clinic-layout, .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .why-grid { grid-template-columns: 1fr 1fr; }
+    .test-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .nav-links { display: none; }
+    .hamburger { display: block; }
+    .nav-links.open {
+      display: flex; flex-direction: column; gap: 1rem;
+      position: fixed; top: 70px; left: 0; right: 0; bottom: 0;
+      background: white; padding: 2rem 5%;
+      align-items: flex-start;
+      box-shadow: var(--shadow-lg);
+    }
+    .nav-links.open a { font-size: 1.2rem; }
+    .clinic-cards { grid-template-columns: 1fr 1fr; }
+    .service-cards { grid-template-columns: 1fr 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 500px) {
+    .why-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
+  }
+
+  /* ── WHATSAPP FLOAT ── */
+  .wa-float {
+    position: fixed; bottom: 30px; right: 30px; z-index: 888;
+    background: #25d366; color: white;
+    width: 58px; height: 58px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.8rem; text-decoration: none;
+    box-shadow: 0 6px 24px rgba(37,211,102,0.5);
+    animation: float 2.5s ease-in-out infinite;
+    transition: transform .2s;
+  }
+  .wa-float:hover { transform: scale(1.1); }
+</style>
+</head>
+<body>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/8801911020888" class="wa-float" title="Chat on WhatsApp" target="_blank">💬</a>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#home" class="logo">
+    <div class="logo-icon">🐾</div>
+    Healing <span>Vet Care</span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#home-service">Services</a></li>
+    <li><a href="#why">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="btn-primary">📅 Book Appointment</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">🏅 Registered Veterinarians • Mohammadpur, Dhaka</div>
+      <h1 class="hero-title">
+        Best <span class="highlight">Veterinary Clinic</span><br>Near Mohammadpur<br>| Healing Vet Care
+      </h1>
+      <p class="hero-sub">Looking for a trusted veterinary clinic near Mohammadpur? We provide professional home and clinic veterinary services with experienced registered veterinarians.</p>
+      <div class="hero-btns">
+        <a href="#home-service" class="btn-primary">🚗 Book Home Service</a>
+        <a href="#clinic-service" class="btn-outline">🏥 Visit Clinic</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-lbl">Happy Pets</span></div>
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-lbl">Years Experience</span></div>
+        <div class="stat"><span class="stat-num">24/7</span><span class="stat-lbl">Emergency Care</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOME SERVICE -->
+<section id="home-service">
+  <div class="section-inner">
+    <div class="section-label">🚗 Doorstep Service</div>
+    <h2 class="section-title">Home Veterinary Service<br>in Mohammadpur</h2>
+    <p class="section-sub">Reliable home vet service for pets in Mohammadpur. Get professional treatment at your doorstep — no stress, no travel.</p>
+
+    <div class="service-layout reveal">
+      <div>
+        <div class="service-cards">
+          <div class="svc-card"><span class="svc-icon">💉</span><div class="svc-name">Vaccination</div></div>
+          <div class="svc-card"><span class="svc-icon">💊</span><div class="svc-name">Deworming</div></div>
+          <div class="svc-card"><span class="svc-icon">🩺</span><div class="svc-name">Health Checkup</div></div>
+          <div class="svc-card"><span class="svc-icon">🏥</span><div class="svc-name">Treatment</div></div>
+          <div class="svc-card"><span class="svc-icon">🩹</span><div class="svc-name">Medicine Push</div></div>
+          <div class="svc-card"><span class="svc-icon">🚨</span><div class="svc-name">Emergency Care</div></div>
+        </div>
+        <div style="margin-top:1.8rem;">
+          <a href="https://wa.me/8801911020888" class="btn-primary" target="_blank">🚗 Book Home Visit</a>
+        </div>
+      </div>
+      <div class="home-svc-info">
+        <div class="feature-pill">
+          <div class="pill-icon">⏱️</div>
+          <div><div class="pill-text">Same-Day Appointment</div><div class="pill-sub">Book and get a vet at your home fast</div></div>
+        </div>
+        <div class="feature-pill">
+          <div class="pill-icon">📍</div>
+          <div><div class="pill-text">Serving All of Mohammadpur</div><div class="pill-sub">We cover your neighbourhood</div></div>
+        </div>
+        <div class="feature-pill">
+          <div class="pill-icon">💚</div>
+          <div><div class="pill-text">Stress-Free for Your Pet</div><div class="pill-sub">No clinic anxiety — treatment at home</div></div>
+        </div>
+        <div class="feature-pill">
+          <div class="pill-icon">👨‍⚕️</div>
+          <div><div class="pill-text">Registered Vet Doctors</div><div class="pill-sub">Trained, certified, and experienced</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLINIC SERVICE -->
+<section id="clinic-service">
+  <div class="section-inner">
+    <div class="section-label">🏥 Clinic Service</div>
+    <h2 class="section-title">Veterinary Clinic<br>Near Mohammadpur</h2>
+    <p class="section-sub">Visit our veterinary clinic near Mohammadpur for advanced treatment and surgical care in a fully equipped facility.</p>
+
+    <div class="clinic-layout reveal">
+      <div class="home-svc-info">
+        <div class="feature-pill">
+          <div class="pill-icon">🏗️</div>
+          <div><div class="pill-text">Fully Equipped Facility</div><div class="pill-sub">Modern equipment for accurate diagnosis</div></div>
+        </div>
+        <div class="feature-pill">
+          <div class="pill-icon">🔬</div>
+          <div><div class="pill-text">Advanced Diagnostics</div><div class="pill-sub">Lab tests & surgical operations</div></div>
+        </div>
+        <div class="feature-pill">
+          <div class="pill-icon">✂️</div>
+          <div><div class="pill-text">Surgical Care</div><div class="pill-sub">Neuter, spay and complex procedures</div></div>
+        </div>
+        <div class="feature-pill">
+          <div class="pill-icon">🛡️</div>
+          <div><div class="pill-text">Safe & Hygienic Environment</div><div class="pill-sub">Clean, sterile, pet-friendly clinic</div></div>
+        </div>
+        <div style="margin-top:0.5rem;">
+          <a href="#location" class="btn-primary">🏥 Visit Our Clinic</a>
+        </div>
+      </div>
+      <div>
+        <div class="clinic-cards">
+          <div class="clinic-card"><span class="svc-icon">💉</span><div class="svc-name">Vaccination</div></div>
+          <div class="clinic-card"><span class="svc-icon">💊</span><div class="svc-name">Deworming</div></div>
+          <div class="clinic-card"><span class="svc-icon">🩺</span><div class="svc-name">Health Checkup</div></div>
+          <div class="clinic-card"><span class="svc-icon">💊</span><div class="svc-name">Treatment</div></div>
+          <div class="clinic-card"><span class="svc-icon">✂️</span><div class="svc-name">Grooming</div></div>
+          <div class="clinic-card"><span class="svc-icon">🔬</span><div class="svc-name">Neuter / Spay Surgery</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="section-inner">
+    <div class="section-label">💚 Why Choose Us</div>
+    <h2 class="section-title">Trusted by Hundreds of Pet Owners</h2>
+    <p class="section-sub" style="color:rgba(255,255,255,0.6)">We combine expertise, compassion, and convenience to deliver the best veterinary care in Mohammadpur.</p>
+    <div class="why-grid reveal">
+      <div class="why-card">
+        <span class="why-icon">👨‍⚕️</span>
+        <div class="why-title">Experienced Registered Veterinarians</div>
+        <div class="why-desc">All our vets are licensed, trained, and passionate about animal health.</div>
+      </div>
+      <div class="why-card">
+        <span class="why-icon">🚨</span>
+        <div class="why-title">24/7 Emergency Service</div>
+        <div class="why-desc">Pet emergencies don't follow a schedule. Neither do we.</div>
+      </div>
+      <div class="why-card">
+        <span class="why-icon">🏠</span>
+        <div class="why-title">Home & Clinic Service</div>
+        <div class="why-desc">We come to you or you come to us — your choice, your comfort.</div>
+      </div>
+      <div class="why-card">
+        <span class="why-icon">💰</span>
+        <div class="why-title">Affordable & Trusted</div>
+        <div class="why-desc">Premium care at fair prices. Transparent fees, no hidden charges.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-inner">
+    <div class="section-label">⭐ Reviews</div>
+    <h2 class="section-title">What Pet Parents Say</h2>
+    <p class="section-sub">Real stories from pet owners who trust Healing Vet Care in Mohammadpur.</p>
+    <div class="test-grid reveal">
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"The home service was amazing! The vet arrived on time, treated my dog Bella very gently, and explained everything clearly. Highly recommended for anyone looking for a vet near Mohammadpur."</p>
+        <div class="test-author">
+          <div class="avatar">R</div>
+          <div><div class="author-name">Rakibul Islam</div><div class="author-pet">🐶 Dog Owner, Mohammadpur</div></div>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"My cat had an emergency at midnight and they responded immediately. The doctor was professional and caring. Best veterinary clinic near Mohammadpur without a doubt!"</p>
+        <div class="test-author">
+          <div class="avatar">S</div>
+          <div><div class="author-name">Sumaya Akter</div><div class="author-pet">🐱 Cat Owner, Shyamoli</div></div>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"Very affordable and trusted service. Got my pet vaccinated and dewormed at home. The vet was gentle and my puppy didn't even cry. Will definitely book again!"</p>
+        <div class="test-author">
+          <div class="avatar">T</div>
+          <div><div class="author-name">Tanvir Ahmed</div><div class="author-pet">🐶 Puppy Owner, Adabor</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="section-inner">
+    <div class="section-label">📍 Location</div>
+    <h2 class="section-title">Find Our Veterinary Clinic<br>Near Mohammadpur</h2>
+    <p class="section-sub">We are conveniently located near Mohammadpur. Drop in anytime or book a home visit from the comfort of your home.</p>
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.0!2d90.3563!3d23.7736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDQ2JzI1LjAiTiA5MMKwMjEnMjIuNyJF!5e0!3m2!1sen!2sbd!4v1620000000000!5m2!1sen!2sbd"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Healing Vet Care Location near Mohammadpur">
+      </iframe>
+    </div>
+    <div style="text-align:center; margin-top:1.5rem;">
+      <a href="https://maps.app.goo.gl/T89JoPLQsQY8tjHU7" target="_blank" class="btn-primary">📍 Open in Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-label">📞 Contact Us</div>
+    <h2 class="section-title">Book Your Appointment Today</h2>
+    <p class="section-sub">Reach us via call or WhatsApp, or fill in the quick form below and we'll get back to you shortly.</p>
+
+    <div class="contact-grid reveal">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Call Us Anytime</div>
+            <div class="contact-val">01911-020888</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">💬</div>
+          <div>
+            <div class="contact-label">WhatsApp</div>
+            <div class="contact-val">01911-020888</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-val">Near Mohammadpur, Dhaka</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">⏰</div>
+          <div>
+            <div class="contact-label">Working Hours</div>
+            <div class="contact-val">24/7 Emergency Available</div>
+          </div>
+        </div>
+        <div class="contact-btns">
+          <a href="tel:+8801911020888" class="btn-call">📞 Call Now</a>
+          <a href="https://wa.me/8801911020888" class="btn-wa" target="_blank">💬 WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="form-box">
+        <div class="form-title">🐾 Quick Booking Form</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="e.g. Rakibul Islam">
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="01X-XXXXXXXX">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Pet Type</label>
+            <select>
+              <option>Dog 🐶</option>
+              <option>Cat 🐱</option>
+              <option>Bird 🐦</option>
+              <option>Rabbit 🐰</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Service Type</label>
+            <select>
+              <option>🚗 Home Service</option>
+              <option>🏥 Clinic Visit</option>
+              <option>🚨 Emergency</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Address / Area</label>
+          <input type="text" placeholder="Your address in Mohammadpur area">
+        </div>
+        <div class="form-group">
+          <label>Message (Optional)</label>
+          <textarea placeholder="Describe your pet's condition or any specific concerns..."></textarea>
+        </div>
+        <button class="btn-primary" style="width:100%; padding:0.85rem; font-size:1rem; justify-content:center;" onclick="alert('Thank you! We will contact you soon. You can also WhatsApp us at 01911-020888')">
+          📅 Book Appointment Now
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo"><div class="logo-icon" style="width:34px;height:34px;">🐾</div> Healing Vet Care</div>
+      <p class="footer-desc">Your trusted veterinary clinic near Mohammadpur. We provide professional home and clinic vet services for dogs, cats, birds, and more.</p>
+      <div class="social-row">
+        <a href="#" class="social-btn" title="Facebook">📘</a>
+        <a href="https://wa.me/8801911020888" class="social-btn" title="WhatsApp" target="_blank">💬</a>
+        <a href="tel:+8801911020888" class="social-btn" title="Call">📞</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#home-service">Home Vaccination</a></li>
+        <li><a href="#home-service">Home Deworming</a></li>
+        <li><a href="#home-service">Health Checkup</a></li>
+        <li><a href="#clinic-service">Clinic Treatment</a></li>
+        <li><a href="#clinic-service">Grooming</a></li>
+        <li><a href="#clinic-service">Neuter / Spay</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#home-service">Home Service</a></li>
+        <li><a href="#clinic-service">Clinic Service</a></li>
+        <li><a href="#why">About Us</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+8801911020888">📞 01911-020888</a></li>
+        <li><a href="https://wa.me/8801911020888" target="_blank">💬 WhatsApp Us</a></li>
+        <li><a href="https://maps.app.goo.gl/T89JoPLQsQY8tjHU7" target="_blank">📍 Mohammadpur, Dhaka</a></li>
+        <li><a href="#contact">⏰ 24/7 Emergency</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2025 Healing Vet Care. All Rights Reserved. | Veterinary Clinic Near Mohammadpur</div>
+    <div>Made with 💚 for pets in Mohammadpur, Dhaka</div>
+  </div>
+</footer>
+
+<script>
+  // Sticky nav shadow
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // Hamburger
+  const ham = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  ham.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(r => observer.observe(r));
+</script>
+</body>
+</html>
